@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Қапланбек — Жоғары аграрлық-техникалық колледж</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a href="#top" class="logo" aria-label="Басты бет">
+        <span class="logo__icon">🌱</span>
+        <span class="logo__text">
+          <strong>ҚАПЛАНБЕК</strong>
+          <small>Жоғары аграрлық-техникалық колледж</small>
+        </span>
+      </a>
+      <button class="nav__toggle" type="button" aria-label="Мәзір" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">Біз туралы</a>
+        <a href="#specialties">Мамандықтар</a>
+        <a href="#admission">Қабылдау</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+      <button type="button" class="btn btn--yellow btn--sm" data-action="start-test">Тестті бастау</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <div class="badge badge--green">
+            <span>🎓</span>
+            <span>2026–2027 оқу жылына қабылдау басталды!</span>
+          </div>
+          <h1 class="hero__title">
+            <span>Болашағыңды</span>
+            <span class="hero__highlight">бүгіннен</span>
+            <span class="hero__title-end">баста!</span>
+          </h1>
+          <p class="hero__desc">
+            95 жылдан астам тарихы бар Қапланбек колледжі — заманауи білім мен үлкен мүмкіндіктер мекені.
+            Ауыл шаруашылығы, IT, экология, ветеринария бағыттары бойынша бәсекеге қабілетті мамандар даярлаймыз.
+          </p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--yellow btn--lg" data-action="start-test">🧠 AI Тестті бастау</button>
+            <a href="#specialties" class="link-arrow">Мамандықтарды қарау →</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>95+</strong>
+              <span>жыл тарих</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>1200+</strong>
+              <span>студент</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>12+</strong>
+              <span>мамандық</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__blob hero__blob--yellow"></div>
+          <div class="hero__blob hero__blob--green"></div>
+          <div class="hero__image-wrap">
+            <img src="assets/hero.jpg" alt="Қапланбек колледжінің студенттері" width="520" height="650" loading="eager">
+          </div>
+          <div class="hero__card hero__card--grant">
+            <span class="hero__card-label">Грант мүмкіндігі</span>
+            <strong>✅ Тегін оқу</strong>
+          </div>
+          <div class="hero__card hero__card--dorm">
+            <span>Жатақхана</span>
+            <strong>🏠 Қарастырылған</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages" id="about">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="badge badge--yellow">Неліктен Қапланбек?</span>
+          <h2>Артықшылықтарымыз</h2>
+        </div>
+        <div class="advantages__grid">
+          <article class="advantage-card">
+            <div class="advantage-card__icon">🎓</div>
+            <h3>Мемлекеттік грант</h3>
+            <p>Мемлекеттік грант негізінде тегін білім алу мүмкіндігі</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-card__icon">🔬</div>
+            <h3>Заманауи зертханалар</h3>
+            <p>Инновациялық технологиялар мен жабдықталған кабинеттер</p>
+          </article>
+          <article class="advantage-card advantage-card--narrow">
+            <div class="advantage-card__icon">🚁</div>
+            <h3>Агродрондар</h3>
+            <p>Агродрондармен жұмыс жасау тәжірибесі — бірегей бағдарлама</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-card__icon">👨‍🏫</div>
+            <h3>Білікті ұстаздар</h3>
+            <p>Кәсіби және тәжірибелі мұғалімдер ұжымы</p>
+          </article>
+          <article class="advantage-card">
+            <div class="advantage-card__icon">🏠</div>
+            <h3>Жатақхана</h3>
+            <p>Оқушыларға арналған ыңғайлы жатақхана қарастырылған</p>
+          </article>
+          <article class="advantage-card advantage-card--narrow">
+            <div class="advantage-card__icon">💼</div>
+            <h3>Жұмысқа орналасу</h3>
+            <p>Өндірістік тәжірибе және жұмысқа орналасу мүмкіндігі</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="specialties" id="specialties">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="badge badge--outline">Мамандықтар</span>
+            <h2>Оқу бағыттары</h2>
+          </div>
+          <a href="#specialties" class="link-purple" id="viewAllSpecialties">Барлық мамандықтарды қарау →</a>
+        </div>
+        <div class="specialties__grid" id="specialtiesGrid">
+          <!-- cards injected by JS for modal wiring -->
+        </div>
+      </div>
+    </section>
+
+    <section class="admission" id="admission">
+      <div class="container admission__inner">
+        <div class="admission__content">
+          <span class="badge badge--green">📋 Қабылдау</span>
+          <h2>2026–2027 оқу жылына қабылдау</h2>
+          <p>
+            Қапланбек колледжіне түсу үшін онлайн өтініш қалдырыңыз немесе байланыс бөліміне хабарласыңыз.
+            Мемлекеттік грант және жатақхана мүмкіндіктері бар.
+          </p>
+          <ul class="admission__list">
+            <li>✓ 9–11 сынып түлектері</li>
+            <li>✓ Құжаттарды электронды түрде қабылдаймыз</li>
+            <li>✓ AI тест арқылы мамандық таңдауға көмектесеміз</li>
+          </ul>
+          <button type="button" class="btn btn--yellow" data-action="open-admission">Өтініш қалдыру</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section" id="ai-test">
+      <div class="container ai-section__inner">
+        <div class="ai-section__left">
+          <span class="badge badge--yellow badge--dark-bg">🚀 Жаңа мүмкіндік!</span>
+          <h2>
+            AI Профориентациялық<br>
+            <span class="text-yellow">Онлайн тест</span>
+          </h2>
+          <p class="ai-section__desc">
+            8–9 сынып оқушылары мен талапкерлерге арналған арнайы AI тест. Өзіңе сәйкес мамандықты анықта,
+            болашақ кәсібіңе алғашқы қадам жаса!
+          </p>
+          <ul class="ai-section__checks">
+            <li>Өзіңе сәйкес мамандықты анықта</li>
+            <li>Қай колледжде оқуға болатынын біл</li>
+            <li>Болашақ кәсібіңе алғашқы қадам жаса</li>
+          </ul>
+          <button type="button" class="btn btn--yellow btn--lg" data-action="start-test">🧠 Тестті бастау — тегін!</button>
+        </div>
+        <div class="ai-section__methods">
+          <p class="ai-section__methods-title">Халықаралық ғылыми зерттеулер негізінде:</p>
+          <div class="method-card">
+            <span class="method-card__num">1</span>
+            <div>
+              <strong>Holland RIASEC</strong>
+              <span>Кәсіби бейімділік типін анықтайды</span>
+            </div>
+          </div>
+          <div class="method-card">
+            <span class="method-card__num">2</span>
+            <div>
+              <strong>Big Five Personality</strong>
+              <span>Тұлғаның 5 негізгі қасиетін өлшейді</span>
+            </div>
+          </div>
+          <div class="method-card">
+            <span class="method-card__num">3</span>
+            <div>
+              <strong>Multiple Intelligences</strong>
+              <span>Гарднердің көп интеллект теориясы</span>
+            </div>
+          </div>
+          <div class="method-card">
+            <span class="method-card__num">4</span>
+            <div>
+              <strong>MBTI элементтері</strong>
+              <span>Тұлға типін анықтайтын психологиялық тест</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="logo logo--footer">
+          <span class="logo__icon logo__icon--sm">🌱</span>
+          <strong>ҚАПЛАНБЕК</strong>
+        </div>
+        <p class="footer__tagline">95 жылдық дәстүр — заманауи білім</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Мамандықтар</h4>
+          <ul>
+            <li><a href="#specialties" data-specialty="agronomy">Агрономия</a></li>
+            <li><a href="#specialties" data-specialty="veterinary">Ветеринария</a></li>
+            <li><a href="#specialties" data-specialty="it">IT</a></li>
+            <li><a href="#specialties" data-specialty="ecology">Экология</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Байланыс</h4>
+          <ul class="footer__contact">
+            <li>📍 Қапланбек ауылы</li>
+            <li><a href="tel:+77001234567">📞 +7 (700) 123-45-67</a></li>
+            <li><a href="mailto:info@kaplanbekk.edu.kz">✉️ info@kaplanbekk.edu.kz</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__cta">
+        <button type="button" class="btn btn--yellow" data-action="start-test">Тестті бастау</button>
+        <p class="footer__copy">© 2026 Қапланбек колледжі</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AI Test Modal -->
+  <div class="modal" id="testModal" aria-hidden="true" role="dialog" aria-labelledby="testModalTitle">
+    <div class="modal__backdrop" data-action="close-modal"></div>
+    <div class="modal__panel">
+      <button type="button" class="modal__close" data-action="close-modal" aria-label="Жабу">×</button>
+      <div id="testIntro">
+        <h2 id="testModalTitle">AI Профориентациялық тест</h2>
+        <p>5 сұраққа жауап беріңіз — сізге сәйкес мамандықты ұсынамыз.</p>
+        <button type="button" class="btn btn--yellow btn--lg btn--block" data-action="test-next">Бастау</button>
+      </div>
+      <div id="testQuestions" hidden>
+        <div class="test-progress">
+          <div class="test-progress__bar" id="testProgressBar"></div>
+        </div>
+        <p class="test-step" id="testStepLabel">Сұрақ 1 / 5</p>
+        <h3 id="testQuestionText"></h3>
+        <div class="test-options" id="testOptions"></div>
+      </div>
+      <div id="testResult" hidden>
+        <h2>Нәтижеңіз</h2>
+        <p class="test-result__lead" id="testResultLead"></p>
+        <div class="test-result__specialty" id="testResultSpecialty"></div>
+        <p class="test-result__desc" id="testResultDesc"></p>
+        <div class="test-result__actions">
+          <button type="button" class="btn btn--yellow" data-action="close-modal">Жабу</button>
+          <a href="#specialties" class="btn btn--outline" data-action="close-and-scroll">Мамандықтарды қарау</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Specialty Detail Modal -->
+  <div class="modal" id="specialtyModal" aria-hidden="true" role="dialog">
+    <div class="modal__backdrop" data-action="close-specialty"></div>
+    <div class="modal__panel modal__panel--sm">
+      <button type="button" class="modal__close" data-action="close-specialty" aria-label="Жабу">×</button>
+      <div id="specialtyModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Admission Form Modal -->
+  <div class="modal" id="admissionModal" aria-hidden="true" role="dialog">
+    <div class="modal__backdrop" data-action="close-admission"></div>
+    <div class="modal__panel modal__panel--sm">
+      <button type="button" class="modal__close" data-action="close-admission" aria-label="Жабу">×</button>
+      <h2>Қабылдауға өтініш</h2>
+      <form id="admissionForm" class="form">
+        <label>
+          Аты-жөніңіз
+          <input type="text" name="name" required placeholder="Мысалы: Айгүл Нұрланқызы">
+        </label>
+        <label>
+          Телефон
+          <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__">
+        </label>
+        <label>
+          Сынып / мамандық қызығушылығы
+          <select name="interest" required>
+            <option value="">Таңдаңыз</option>
+            <option>9 сынып</option>
+            <option>10 сынып</option>
+            <option>11 сынып</option>
+            <option>Түлек</option>
+          </select>
+        </label>
+        <label>
+          Қалауыңыз бойынша мамандық
+          <select name="specialty">
+            <option value="">Таңдамаған</option>
+            <option>Агрономия</option>
+            <option>Ветеринария</option>
+            <option>Ақпараттық технологиялар</option>
+            <option>Экология</option>
+            <option>Есеп және аудит</option>
+            <option>Ауыл шаруашылығы техникасы</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn--yellow btn--block">Жіберу</button>
+      </form>
+      <p id="admissionSuccess" class="form-success" hidden>Өтінішіңіз қабылданды! Жақын арада хабарласамыз.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
